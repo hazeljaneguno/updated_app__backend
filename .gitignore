@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Private Firebase credentials
+config/firebase-account-service.json
+firebase-account-service.json
+service-account.json
+*firebase-adminsdk*.json
+firebase-config.txt
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
